@@ -84,7 +84,5 @@
   { "course": "NF21", "skill": ["ISI", "C"] },
   { "course": "NF21", "skill": ["ISI", "E"] },
   { "course": "IF17", "skill": ["ISI", "C"] },
-  { "course": "IF28", "skill": ["ISI", "C"] },
-  { "course": "IF40", "skill": ["ISI", "D"] },
-  { "course": "IF46", "skill": ["ISI", "D"] }
+  { "course": "IF28", "skill": ["ISI", "C"] }
 ]
